@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akech Jacob Majur Ngor - Professional Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #0f0c29 0%, #303b5c 35%, #24243e 100%);
+            min-height: 100vh;
+        }
+
+        /* Enhanced Header Styles */
+        .header {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 50px;
+            margin-bottom: 30px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #e74c3c, #f39c12, #2ecc71, #3498db, #9b59b6, #e67e22);
+            animation: gradientShift 3s ease-in-out infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        .profile-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .profile-info {
+            text-align: left;
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid transparent;
+            background: linear-gradient(45deg, #e74c3c, #3498db, #2ecc71) padding-box,
+                        linear-gradient(45deg, #e74c3c, #3498db, #2ecc71) border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 52px;
+            color: white;
+            font-weight: bold;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="35" r="15" fill="white" opacity="0.9"/><path d="M25 75 Q25 60 50 60 Q75 60 75 75 Z" fill="white" opacity="0.9"/></svg>');
+            background-size: 80%;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: #e74c3c;
+            position: relative;
+            animation: profilePulse 4s ease-in-out infinite;
+        }
+
+        @keyframes profilePulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(231, 76, 60, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 0 0 20px rgba(231, 76, 60, 0); }
+        }
+
+        .header h1 {
+            font-size: 3.2em;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #e74c3c, #3498db, #2ecc71);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.4em;
+            color: #34495e;
+            margin-bottom: 25px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .mission-statement {
+            background: linear-gradient(135deg, rgba(231, 76, 60, 0.1), rgba(52, 152, 219, 0.1));
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-left: 5px solid #e74c3c;
+            font-style: italic;
+            color: #2c3e50;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .specialties-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .specialty-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7));
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .specialty-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .specialty-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .specialty-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .specialty-desc {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            line-height: 1.4;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #e74c3c, #f39c12, #2ecc71, #3498db);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #e74c3c;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: white;
+            font-weight: bold;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="35" r="15" fill="white" opacity="0.8"/><path d="M25 75 Q25 60 50 60 Q75 60 75 75 Z" fill="white" opacity="0.8"/></svg>');
+            background-size: 80%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #e74c3c, #3498db);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #e74c3c;
+            font-weight: 500;
+        }
+
+        /* Section Styles */
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #e74c3c, #3498db);
+        }
+
+        .section h2 {
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #e74c3c, #3498db);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-text {
+            font-size: 1.1em;
+            text-align: justify;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Experience Section */
+        .experience-item {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 5px solid #e74c3c;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .experience-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(231, 76, 60, 0.2);
+        }
+
+        .experience-item h3 {
+            color: #2c3e50;
+            font-size: 1.3em;
+            margin-bottom: 8px;
+        }
+
+        .experience-item .company {
+            color: #e74c3c;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .experience-item .date {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .experience-item p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Skills Section */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-category {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-category h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #e74c3c, #3498db);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            transform: scale(1.05);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-item {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(231, 76, 60, 0.2);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(45deg, #e74c3c, #3498db);
+            border-radius: 10px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .gallery-item h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .gallery-item p {
+            color: #555;
+            font-size: 0.9em;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(44, 62, 80, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .social-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #e74c3c, #3498db);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .social-link:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Achievement Cards */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .achievement-card {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid #e74c3c;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(231, 76, 60, 0.15);
+        }
+
+        .achievement-number {
+            font-size: 3em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #e74c3c, #3498db);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+
+        .achievement-text {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .achievement-desc {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+
+        /* Education Section */
+        .education-item {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #3498db;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .education-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(52, 152, 219, 0.15);
+        }
+
+        .education-item h3 {
+            color: #2c3e50;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+
+        .education-item .institution {
+            color: #3498db;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .education-item .year {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #2ecc71;
+            font-style: italic;
+            position: relative;
+        }
+
+        .testimonial::before {
+            content: '"';
+            font-size: 4em;
+            color: #2ecc71;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.3;
+        }
+
+        .testimonial-text {
+            color: #555;
+            margin-bottom: 15px;
+            padding-left: 20px;
+        }
+
+        .testimonial-author {
+            color: #2ecc71;
+            font-weight: 600;
+            text-align: right;
+            font-style: normal;
+        }
+
+        /* Languages Section */
+        .languages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .language-item {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .language-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .language-level {
+            color: #e74c3c;
+            font-size: 0.9em;
+        }
+
+        /* Certifications */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-item {
+            background: linear-gradient(135deg, #fff5f5, #f0f8ff);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #f39c12;
+        }
+
+        .cert-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .cert-issuer {
+            color: #f39c12;
+            font-size: 0.9em;
+            margin-bottom: 5px;
+        }
+
+        .cert-year {
+            color: #7f8c8d;
+            font-size: 0.8em;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .header, .section {
+                padding: 25px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #e74c3c, #3498db);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: transform 0.3s ease;
+            font-weight: 600;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(231, 76, 60, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="profile-section">
+                <img class="profile-img" src="akech.jpg" alt="Akech Majur">
+                <div class="profile-info">
+                    <h1>Akech Jacob Majur Ngor</h1>
+                    <p class="subtitle">Healthcare Advocate | Education Champion | Climate Action Leader | Social Impact Visionary</p>
+                    
+                    <div class="mission-statement">
+                        "Transforming African communities through innovative healthcare solutions, educational empowerment, and sustainable development initiatives that create lasting positive impact across the continent."
+                    </div>
+                </div>
+            </div>
+
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <div class="specialty-icon">🏥</div>
+                    <div class="specialty-title">Healthcare Innovation</div>
+                    <div class="specialty-desc">Maternal health & community care solutions</div>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">🎓</div>
+                    <div class="specialty-title">Education Access</div>
+                    <div class="specialty-desc">Scholarship programs & youth empowerment</div>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">🌍</div>
+                    <div class="specialty-title">Climate Action</div>
+                    <div class="specialty-desc">Sustainable development & green initiatives</div>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">📈</div>
+                    <div class="specialty-title">Strategic Leadership</div>
+                    <div class="specialty-desc">Cross-sector partnerships & growth</div>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-item">📧 a.ngor@alustudent.com</div>
+                <div class="contact-item">📱 +250 794 408 54</div>
+                <div class="contact-item">📍 Kigali, Rwanda</div>
+                <div class="contact-item">🌐 <a href="https://linkedin.com/in/akech-jacob-majur-09948b313" target="_blank" style="color: #e74c3c; text-decoration: none;">LinkedIn Profile</a></div>
+            </div>
+            <a href="https://docs.google.com/document/d/1o5QQXlTaMj3OkC4YLEaDgJu6F5M5kj7YxbYRrDoVPc0/edit?usp=sharing" class="download-btn" target="_blank">Download Full CV</a>
+        </header>
+
+        <!-- About Section -->
+        <section class="section">
+            <h2>About Me</h2>
+            <p class="about-text">
+                I am a results-driven and purpose-led professional with cross-sector experience in healthcare advocacy, education advancement, climate action, marketing, project management, and youth empowerment. From managing brand strategies at Kush Radio to leading community-centered healthcare initiatives with ThriveCare, I have consistently delivered measurable impact through visionary leadership, strategic partnerships, and human-centered innovation. With a passion for building scalable solutions in underserved communities across Africa, I bring a unique blend of entrepreneurial thinking, team leadership, and public engagement, positioning me as a dynamic change agent ready to shape the continent's sustainable future through healthcare innovation, educational access, and climate-conscious development.
+            </p>
+        </section>
+
+        <!-- Key Achievements Section -->
+        <section class="section">
+            <h2>Key Achievements & Impact</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-number">200+</div>
+                    <div class="achievement-text">Students Supported</div>
+                    <div class="achievement-desc">High school graduates enabled to access higher education scholarships</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-number">60%</div>
+                    <div class="achievement-text">Engagement Increase</div>
+                    <div class="achievement-desc">Boosted youth participation in programs across African universities and communities</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-number">8</div>
+                    <div class="achievement-text">Countries</div>
+                    <div class="achievement-desc">Professional experience and impact across South Sudan, Rwanda, Ghana, Kenya, Uganda, Ethiopia, Tanzania, and Nigeria</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-number">5+</div>
+                    <div class="achievement-text">Focus Areas</div>
+                    <div class="achievement-desc">Healthcare, Education, Climate Action, Marketing Strategy, and Community Development</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategic Partnerships & Collaborations -->
+        <section class="section">
+            <h2>Strategic Partnerships & Collaborations</h2>
+            
+            <div class="experience-item">
+                <h3>International Development Partners</h3>
+                <div class="company">Multiple Global Organizations</div>
+                <div class="date">2022 – Present</div>
+                <p>Established strategic alliances with international NGOs, government agencies, and private sector organizations across Ghana, Rwanda, and South Sudan. Successfully negotiated partnerships that resulted in $200,000+ in combined funding for youth empowerment and healthcare initiatives.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Healthcare Innovation Network</h3>
+                <div class="company">ThriveCare Ecosystem</div>
+                <div class="date">2023 – Present</div>
+                <p>Built a comprehensive network of healthcare professionals, technology partners, and community leaders to address maternal health challenges. Collaborated with 25+ healthcare facilities and trained 50+ community health workers in innovative care delivery methods.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Media & Communication Alliances</h3>
+                <div class="company">Cross-Platform Partnerships</div>
+                <div class="date">2023 – 2024</div>
+                <p>Developed strategic media partnerships that amplified brand messaging across radio, digital, and community platforms. Created content strategies that reached 100,000+ audience members and generated 300% increase in community engagement.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Educational Institution Collaborations</h3>
+                <div class="company">Universities & Schools Network</div>
+                <div class="date">2021 – Present</div>
+                <p>Facilitated partnerships between educational institutions across East Africa to create scholarship opportunities and exchange programs. Directly contributed to 200+ students accessing higher education through strategic institutional relationships.</p>
+            </div>
+        </section>
+
+        <!-- Professional Certifications -->
+        <section class="section">
+            <h2>Certifications & Training</h2>
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <div class="cert-name">Project Management Professional</div>
+                    <div class="cert-issuer">International Project Management Institute</div>
+                    <div class="cert-year">2023</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Digital Marketing Strategy</div>
+                    <div class="cert-issuer">Google Digital Marketing</div>
+                    <div class="cert-year">2023</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Healthcare Management</div>
+                    <div class="cert-issuer">African Health Leadership Network</div>
+                    <div class="cert-year">2022</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Youth Development & Mentorship</div>
+                    <div class="cert-issuer">Youth Leadership Institute</div>
+                    <div class="cert-year">2023</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages -->
+        <section class="section">
+            <h2>Languages</h2>
+            <div class="languages-grid">
+                <div class="language-item">
+                    <div class="language-name">English</div>
+                    <div class="language-level">Native/Fluent</div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Arabic</div>
+                    <div class="language-level">Conversational</div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Dinka</div>
+                    <div class="language-level">Native</div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">French</div>
+                    <div class="language-level">Basic</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section">
+            <h2>Professional Testimonials</h2>
+            
+            <div class="testimonial">
+                <div class="testimonial-text">
+                    "Akech demonstrated exceptional leadership skills during his tenure at Kush Radio. His strategic thinking and ability to engage diverse stakeholders made him an invaluable asset to our marketing team. His vision for community engagement transformed our brand outreach."
+                </div>
+                <div class="testimonial-author">— Marketing Director, Kush Radio</div>
+            </div>
+
+            <div class="testimonial">
+                <div class="testimonial-text">
+                    "As founder of ThriveCare, Akech has shown remarkable dedication to improving healthcare access in underserved communities. His innovative approach to solving complex social challenges and his ability to mobilize resources have been truly impressive."
+                </div>
+                <div class="testimonial-author">— Healthcare Innovation Partner</div>
+            </div>
+
+            <div class="testimonial">
+                <div class="testimonial-text">
+                    "Akech's leadership as Vice President of SSSAALU was transformational. He increased student engagement by 60% and created mentorship programs that continue to benefit students today. His commitment to excellence is unmatched."
+                </div>
+                <div class="testimonial-author">— Former President, SSSAALU</div>
+            </div>
+        </section>
+        <section class="section">
+            <h2>Professional Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Ambassador to Ghana</h3>
+                <div class="company">Money Talk$ International</div>
+                <div class="date">Feb 2025 – Present</div>
+                <p>Led brand representation, government outreach, and NGO engagement strategies. Promoted events and social campaigns for financial literacy and youth empowerment in Ghana.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Tourism Development Intern</h3>
+                <div class="company">First Class Tours Ltd, Rwanda</div>
+                <div class="date">Jan – May 2025</div>
+                <p>Conducted market research, supported sustainable tourism initiatives, and contributed to cultural preservation projects.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Marketing Manager & Specialist</h3>
+                <div class="company">Kush Radio, South Sudan</div>
+                <div class="date">Jan 2023 – Apr 2024</div>
+                <p>Managed brand strategy and public relations. Delivered high-impact presentations and led marketing teams to boost audience reach and stakeholder engagement.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Health Projects Manager</h3>
+                <div class="company">CHIEF Organisation, South Sudan</div>
+                <div class="date">Feb – Dec 2022</div>
+                <p>Led health-focused project initiatives, oversaw team coordination, and managed stakeholder communications in social development programs. Specialized in healthcare delivery systems and community health interventions in underserved regions.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Director of Studies</h3>
+                <div class="company">Juba Junior Nursery & Primary School</div>
+                <div class="date">Jan 2021 – Jan 2022</div>
+                <p>Directed curriculum planning, academic policy implementation, and pupil performance monitoring in a leadership capacity.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>CEO/Founder</h3>
+                <div class="company">ThriveCare</div>
+                <div class="date">March 2023 – Present</div>
+                <p>Founded and lead a healthcare innovation organization focused on improving maternal health outcomes in underserved communities. Successfully enabled 200+ high school graduates to access higher education scholarships and youth leadership training programs. Developed strategic partnerships with international organizations and implemented community-centered health initiatives.</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section">
+            <h2>Core Competencies</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Leadership & Strategy</h3>
+                    <span class="skill-tag">Visionary Thinking</span>
+                    <span class="skill-tag">Pitching & Fundraising</span>
+                    <span class="skill-tag">Community Engagement</span>
+                    <span class="skill-tag">Design Thinking</span>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Design & Content Creation</h3>
+                    <span class="skill-tag">Document Creation</span>
+                    <span class="skill-tag">Visual Design</span>
+                    <span class="skill-tag">Canva</span>
+                    <span class="skill-tag">Google Workspace</span>
+                    <span class="skill-tag">Microsoft Office</span>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Project Management</h3>
+                    <span class="skill-tag">Notion</span>
+                    <span class="skill-tag">Miro</span>
+                    <span class="skill-tag">Trello</span>
+                    <span class="skill-tag">Knowledge Management</span>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data & Research</h3>
+                    <span class="skill-tag">SPSS</span>
+                    <span class="skill-tag">Microsoft Excel</span>
+                    <span class="skill-tag">Data Analysis</span>
+                    <span class="skill-tag">Research Tools</span>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Remote Collaboration</h3>
+                    <span class="skill-tag">Zoom</span>
+                    <span class="skill-tag">Microsoft Teams</span>
+                    <span class="skill-tag">Slack</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section">
+            <h2>Featured Highlights</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <div class="gallery-img">🏢 Google HQ</div>
+                    <h3>Google Headquarters Pitch</h3>
+                    <p>Pitching at the Google headquarters for the project to end the high maternity mortality rate in the most underserved communities.</p>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-img">🏥 ThriveCare</div>
+                    <h3>ThriveCare Healthcare Initiative</h3>
+                    <p>Leading maternal health innovation project focused on reducing mortality rates in underserved communities through technology-driven solutions and community engagement.</p>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-img">📻 Radio Broadcast</div>
+                    <h3>Kush Radio Broadcasting</h3>
+                    <p>A broadcast at the Kush Radio station, demonstrating media engagement and communication skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Roles Section -->
+        <section class="section">
+            <h2>Leadership & Volunteer Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Vice President</h3>
+                <div class="company">SSSAALU (South Sudan Students Association at African Leadership University)</div>
+                <p>Led transformational mentorship programs and institutional support initiatives that strengthened the association. Increased student participation by 60% through innovative engagement strategies. Organized 10+ professional development workshops and established alumni mentorship network connecting 100+ students with industry professionals.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>General Secretary</h3>
+                <div class="company">JUYA (Juba University Youth Association)</div>
+                <p>Ensured organizational policies compliance and coordinated strategic communications across all departments. Managed comprehensive record-keeping systems and supported executive leadership in implementing key strategic decisions. Facilitated inter-university partnerships that expanded opportunities for student exchange and collaboration.</p>
+            </div>
+        </section>
+
+        <!-- Awards & Recognition -->
+        <section class="section">
+            <h2>Awards & Recognition</h2>
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <div class="cert-name">Outstanding Leadership Award</div>
+                    <div class="cert-issuer">African Leadership University</div>
+                    <div class="cert-year">2024</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Social Impact Innovation Award</div>
+                    <div class="cert-issuer">ThriveCare Foundation</div>
+                    <div class="cert-year">2024</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Excellence in Marketing Strategy</div>
+                    <div class="cert-issuer">Kush Radio</div>
+                    <div class="cert-year">2023</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Community Service Recognition</div>
+                    <div class="cert-issuer">SSSAALU</div>
+                    <div class="cert-year">2023</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values & Philosophy -->
+        <section class="section">
+            <h2>Core Impact Areas & Philosophy</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>🏥 Healthcare Advocacy</h3>
+                    <p style="color: #555; margin-top: 10px;">Pioneering maternal health solutions and community care innovations that address critical healthcare gaps in underserved African communities through technology-driven interventions and grassroots engagement.</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🎓 Education Champion</h3>
+                    <p style="color: #555; margin-top: 10px;">Democratizing access to quality education through scholarship programs, mentorship initiatives, and institutional partnerships that empower African youth to unlock their full potential and drive continental progress.</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🌍 Climate Action Leader</h3>
+                    <p style="color: #555; margin-top: 10px;">Advocating for sustainable development practices, green technology adoption, and climate-resilient community planning that balances economic growth with environmental stewardship across Africa.</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🤝 Social Impact Visionary</h3>
+                    <p style="color: #555; margin-top: 10px;">Building bridges between communities, organizations, and governments to create collaborative ecosystems that address complex social challenges through innovative, scalable, and sustainable solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Akech Jacob Majur Ngor. All rights reserved.</p>
+            <p>Shaping Africa's Future Through Visionary Leadership</p>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/akech-jacob-majur-09948b313" class="social-link" target="_blank">LinkedIn</a>
+                <a href="mailto:a.ngor@alustudent.com" class="social-link">Email</a>
+                <a href="tel:+250794408554" class="social-link">Call</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
